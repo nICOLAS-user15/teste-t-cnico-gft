@@ -1,0 +1,10 @@
+Chatgpt, crie uma classe em C# para gerenciar um projeto com as seguintes características:
+Nome do projeto: "Aplicativo Mobile"
+Orçamento inicial: R$5000,00
+Número de membros da equipe: 4
+A classe deve permitir acessar e modificar os dados do projeto, garantindo que o orçamento e o número de membros sejam sempre valores positivos (validação ao modificar). Além disso, deve conter um método para calcular o orçamento médio por membro, que é o orçamento dividido pelo número de membros.
+
+O código deve ter comentários explicativos e seguir boas práticas de programação orientada a objetos, como encapsulamento, uso adequado de propriedades e métodos.
+
+Por favor, forneça o código completo da classe com essas especificações.
+
