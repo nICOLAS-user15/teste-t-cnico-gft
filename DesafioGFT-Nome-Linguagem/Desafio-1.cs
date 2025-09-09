@@ -2,8 +2,8 @@ using System;
 
 class ItemEstoque
     {
-        private string nome;
-        private int quantidade;
+        public string nome;
+        public int quantidade;
 
         public ItemEstoque(string nome, int quantidadeInicial)
         {
